@@ -1,6 +1,6 @@
 // Автоматична копія collection.json (щоб сайт працював, коли відкрито як файл)
 window.COLLECTION = {
-  "updated": "2026-12-16",
+  "updated": "2026-12-25",
   "records": [
     {
       "id": "kino-gruppa-krovi",
@@ -478,7 +478,7 @@ window.COLLECTION = {
       "about": "Дебютний альбом ужгородського гурту Epolets вийшов у 2014 році і приніс гурту відомість. До 10-річчя у 2024 році вийшло ювілейне вінілове видання. Конверт чорний, з подряпинами, кругла червона наліпка «10th anniversary edition».",
       "tracks": [],
       "currency": "UAH",
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -661,7 +661,7 @@ window.COLLECTION = {
         "Тиха революція (feat. Дарія Астаф'єва)"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -721,7 +721,7 @@ window.COLLECTION = {
         "Enemy (with JID)"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": false
     },
     {
@@ -762,7 +762,7 @@ window.COLLECTION = {
       ],
       "currency": "UAH",
       "priceAdjust": 1500,
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -871,7 +871,7 @@ window.COLLECTION = {
         "Добряк"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": false
     },
     {
@@ -920,7 +920,7 @@ window.COLLECTION = {
         "One More Chance"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": false
     },
     {
@@ -966,8 +966,8 @@ window.COLLECTION = {
         "Hotride"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-16",
-      "priceInStock": false
+      "priceChecked": "2026-12-25",
+      "priceInStock": true
     },
     {
       "id": "bloodhound-gang-hooray-for-boobies",
@@ -1016,7 +1016,7 @@ window.COLLECTION = {
         "The Ten Coolest Things About New Jersey"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": false
     },
     {
@@ -1055,7 +1055,7 @@ window.COLLECTION = {
       "priceUrl": "https://jpv.com.ua/product/kurgan-agregat-zembondzhu-zelenyj-prozoryj-albom-limitovane-perevydannya/",
       "currency": "UAH",
       "price": 2878,
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -1213,7 +1213,7 @@ window.COLLECTION = {
       "priceUrl": "https://jpv.com.ua/product/michael-jackson-number-ones-2-plativky-remasteryng-zbirnyk-perevydannya/",
       "currency": "UAH",
       "price": 2338,
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": false
     },
     {
@@ -1234,7 +1234,7 @@ window.COLLECTION = {
         "Photo/photo_46_2026-10-25_14-18-10.jpg",
         "Photo/photo_45_2026-10-25_14-18-10.jpg"
       ],
-      "price": 2048,
+      "price": 2098,
       "priceBasis": "jpv.com.ua (Just Punk Vinyl)",
       "priceUrl": "https://jpv.com.ua/product/linkin-park-hybrid-theory-rozkladna-obkladinka-albom-perevidannya/",
       "format": "LP",
@@ -1256,7 +1256,7 @@ window.COLLECTION = {
         "Pushing Me Away"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -1270,6 +1270,10 @@ window.COLLECTION = {
         {
           "date": "2026-12-16",
           "price": 2048
+        },
+        {
+          "date": "2026-12-25",
+          "price": 2098
         }
       ]
     },
@@ -1312,7 +1316,7 @@ window.COLLECTION = {
         "Nebel"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -1376,7 +1380,7 @@ window.COLLECTION = {
         "Touch (2021 Epilogue)"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": false
     },
     {
@@ -1475,7 +1479,7 @@ window.COLLECTION = {
       "currency": "UAH",
       "added": "2026-10-28",
       "boughtNote": "jpv.com.ua · 1 800 ₴ · в наявності · лімітоване",
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -1532,7 +1536,7 @@ window.COLLECTION = {
       "currency": "UAH",
       "added": "2026-10-28",
       "boughtNote": "jpv.com.ua · 1 650 ₴ · в наявності · рожевий вініл",
-      "priceChecked": "2026-12-16",
+      "priceChecked": "2026-12-25",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -1604,20 +1608,7 @@ window.COLLECTION = {
         }
       ],
       "priceSuggested": 2250,
-      "priceSourcesAuto": [
-        {
-          "source": "prom.ua",
-          "price": 1785,
-          "title": "Three Days Grace One-X (LP, Album, Vinyl)",
-          "url": "https://prom.ua/ua/p1987693910-three-days-grace.html"
-        },
-        {
-          "source": "prom.ua",
-          "price": 2681,
-          "title": "Вінілова платівка Three Days Grace One-X 1LP (889853460212)",
-          "url": "https://prom.ua/ua/p2618494309-vinilovaya-plastinka-three.html"
-        }
-      ]
+      "priceSourcesAuto": []
     },
     {
       "id": "agon-zakladka",
@@ -1793,69 +1784,21 @@ window.COLLECTION = {
     }
   ],
   "priceCheck": {
-    "requested": "2026-12-16T10:44:15.885Z",
-    "date": "2026-12-16",
-    "before": 61464,
-    "after": 63522,
+    "requested": "2026-12-25T12:23:53.796Z",
+    "date": "2026-12-25",
+    "before": 63522,
+    "after": 63572,
     "changed": [
-      {
-        "id": "epolets-dogma",
-        "album": "Dogma (10th Anniversary Edition)",
-        "old": 1900,
-        "new": 2108
-      },
-      {
-        "id": "kurgan-agregat-pole-kanifoli",
-        "album": "Поле каніфолі",
-        "old": 2500,
-        "new": 2878
-      },
-      {
-        "id": "kurgan-agregat-zembondzhu-autograph",
-        "album": "Зембонджу (з автографами)",
-        "old": 4000,
-        "new": 4378
-      },
-      {
-        "id": "kurgan-agregat-zembondzhu",
-        "album": "Зембонджу",
-        "old": 2500,
-        "new": 2878
-      },
       {
         "id": "linkin-park-hybrid-theory",
         "album": "Hybrid Theory",
-        "old": 1898,
-        "new": 2048
-      },
-      {
-        "id": "rammstein-mutter",
-        "album": "Mutter",
-        "old": 3728,
-        "new": 4018
-      },
-      {
-        "id": "susidy-sterpliat-z-naihlybshykh-kutkiv",
-        "album": "З найглибших кутків",
-        "old": 1800,
-        "new": 1968
-      },
-      {
-        "id": "quest-pistols-greatest-hits",
-        "album": "Greatest Hits",
-        "old": 1650,
-        "new": 1758
+        "old": 2048,
+        "new": 2098
       }
     ],
-    "unchanged": 7,
+    "unchanged": 14,
     "skipped": 15,
     "suggested": [
-      {
-        "id": "three-days-grace-three-days-grace",
-        "album": "One-X",
-        "price": 1149,
-        "suggested": 2250
-      },
       {
         "id": "agon-zakladka",
         "album": "Закладка",
