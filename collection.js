@@ -1,6 +1,6 @@
 // Автоматична копія collection.json (щоб сайт працював, коли відкрито як файл)
 window.COLLECTION = {
-  "updated": "2026-12-25",
+  "updated": "2026-12-30",
   "records": [
     {
       "id": "kino-gruppa-krovi",
@@ -478,7 +478,7 @@ window.COLLECTION = {
       "about": "Дебютний альбом ужгородського гурту Epolets вийшов у 2014 році і приніс гурту відомість. До 10-річчя у 2024 році вийшло ювілейне вінілове видання. Конверт чорний, з подряпинами, кругла червона наліпка «10th anniversary edition».",
       "tracks": [],
       "currency": "UAH",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -661,7 +661,7 @@ window.COLLECTION = {
         "Тиха революція (feat. Дарія Астаф'єва)"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -721,7 +721,7 @@ window.COLLECTION = {
         "Enemy (with JID)"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": false
     },
     {
@@ -762,7 +762,7 @@ window.COLLECTION = {
       ],
       "currency": "UAH",
       "priceAdjust": 1500,
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -871,7 +871,7 @@ window.COLLECTION = {
         "Добряк"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": false
     },
     {
@@ -920,7 +920,7 @@ window.COLLECTION = {
         "One More Chance"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": false
     },
     {
@@ -966,7 +966,7 @@ window.COLLECTION = {
         "Hotride"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": true
     },
     {
@@ -1016,7 +1016,7 @@ window.COLLECTION = {
         "The Ten Coolest Things About New Jersey"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": false
     },
     {
@@ -1055,7 +1055,7 @@ window.COLLECTION = {
       "priceUrl": "https://jpv.com.ua/product/kurgan-agregat-zembondzhu-zelenyj-prozoryj-albom-limitovane-perevydannya/",
       "currency": "UAH",
       "price": 2878,
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -1213,7 +1213,7 @@ window.COLLECTION = {
       "priceUrl": "https://jpv.com.ua/product/michael-jackson-number-ones-2-plativky-remasteryng-zbirnyk-perevydannya/",
       "currency": "UAH",
       "price": 2338,
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": false
     },
     {
@@ -1256,7 +1256,7 @@ window.COLLECTION = {
         "Pushing Me Away"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -1316,7 +1316,7 @@ window.COLLECTION = {
         "Nebel"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -1380,7 +1380,7 @@ window.COLLECTION = {
         "Touch (2021 Epilogue)"
       ],
       "currency": "UAH",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": false
     },
     {
@@ -1479,7 +1479,7 @@ window.COLLECTION = {
       "currency": "UAH",
       "added": "2026-10-28",
       "boughtNote": "jpv.com.ua · 1 800 ₴ · в наявності · лімітоване",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -1536,7 +1536,7 @@ window.COLLECTION = {
       "currency": "UAH",
       "added": "2026-10-28",
       "boughtNote": "jpv.com.ua · 1 650 ₴ · в наявності · рожевий вініл",
-      "priceChecked": "2026-12-25",
+      "priceChecked": "2026-12-30",
       "priceInStock": true,
       "priceHistory": [
         {
@@ -1784,19 +1784,12 @@ window.COLLECTION = {
     }
   ],
   "priceCheck": {
-    "requested": "2026-12-25T12:23:53.796Z",
-    "date": "2026-12-25",
-    "before": 63522,
+    "requested": "2026-12-30T23:27:15.078Z",
+    "date": "2026-12-30",
+    "before": 63572,
     "after": 63572,
-    "changed": [
-      {
-        "id": "linkin-park-hybrid-theory",
-        "album": "Hybrid Theory",
-        "old": 2048,
-        "new": 2098
-      }
-    ],
-    "unchanged": 14,
+    "changed": [],
+    "unchanged": 15,
     "skipped": 15,
     "suggested": [
       {
